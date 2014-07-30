@@ -3,7 +3,7 @@ flickr1-noauth.xsl is a version of XSL Flickr that excludes all services requiri
 * [photos.getSizes](https://www.flickr.com/services/api/explore/flickr.photos.getSizes)
 * [photosets.getPhotos](https://www.flickr.com/services/api/flickr.galleries.getPhotos.html)
 
-Declare a prefix for the library namespace, import the library, define a global parameter for your API key and you're set to go.
+Just like with XSL Flickr, declare a prefix for the library namespace, import the library, define a global parameter for your API key and you're ready to use it.
 
 #### Requirements ####
 * Cascade Server with XSLT 1.0
