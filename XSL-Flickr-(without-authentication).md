@@ -1,9 +1,7 @@
-A version of XSL Flickr that excludes all services requiring authentication. So far, the library supports the following Flickr API methods:
-* photos.getInfo
-* photos.getSizes
-* photosets.getPhotos
-
-#### Uses ####
+flickr1-noauth.xsl is a version of XSL Flickr that excludes all services requiring authentication. So far, the library supports the following Flickr API methods:
+* [photos.getInfo](https://www.flickr.com/services/api/flickr.photos.getInfo.html)
+* [photos.getSizes](https://www.flickr.com/services/api/explore/flickr.photos.getSizes)
+* [photosets.getPhotos](https://www.flickr.com/services/api/flickr.galleries.getPhotos.html)
 
 #### How to Use ####
 Declare a prefix for the library namespace, import the library, define a global parameter for your API key and you're set to go.
@@ -18,6 +16,8 @@ Declare a prefix for the library namespace, import the library, define a global 
 3. To get around this, I've compiled a version of the library that excludes any code referencing the depracated namespace.
 
 #### Related Links ####
+[Flickr API Documentation](https://www.flickr.com/services/api/)
+
 [Matt Carter's 2011 presentation](http://mdcarter.people.unm.edu/csuc11/presentations/csuc11/index.html)
 
 [XSL Flickr library by Norman Walsh](http://norman.walsh.name/2005/projects/xslflickr)
