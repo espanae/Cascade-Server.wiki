@@ -1,4 +1,4 @@
-flickr1-noauth.xsl is a version of XSL Flickr that excludes all services requiring authentication. So far, the library supports the following Flickr API methods:
+**flickr1-noauth.xsl** is a version of XSL Flickr that excludes all services requiring authentication. So far, the library supports the following Flickr API methods:
 * [photos.getInfo](https://www.flickr.com/services/api/flickr.photos.getInfo.html)
 * [photos.getSizes](https://www.flickr.com/services/api/explore/flickr.photos.getSizes)
 * [photosets.getPhotos](https://www.flickr.com/services/api/flickr.galleries.getPhotos.html)
