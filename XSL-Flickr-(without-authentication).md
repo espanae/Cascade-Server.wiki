@@ -3,7 +3,6 @@ flickr1-noauth.xsl is a version of XSL Flickr that excludes all services requiri
 * [photos.getSizes](https://www.flickr.com/services/api/explore/flickr.photos.getSizes)
 * [photosets.getPhotos](https://www.flickr.com/services/api/flickr.galleries.getPhotos.html)
 
-#### How to Use ####
 Declare a prefix for the library namespace, import the library, define a global parameter for your API key and you're set to go.
 
 #### Requirements ####
