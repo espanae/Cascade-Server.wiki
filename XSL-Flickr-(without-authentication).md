@@ -6,7 +6,7 @@ flickr1-noauth.xsl is a version of XSL Flickr that excludes all services requiri
 Just like with XSL Flickr, declare a prefix for the library namespace, import the library, define a global parameter for your API key and you're ready to use it.
 
 #### Requirements ####
-* Cascade Server with XSLT 1.0
+* XSLT 1.0
 
 #### Background ####
 1. After seeing Matt Carter's "Blogging and Photo Gallery" presentation, I began using Norman Walsh's XSL library (specifically flickr1.xsl) to leverage Flickr's API in Cascade Server.
