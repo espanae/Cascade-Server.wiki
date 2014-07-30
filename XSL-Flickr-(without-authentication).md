@@ -10,8 +10,7 @@ Just like with XSL Flickr, declare a prefix for the library namespace, import th
 
 #### Background ####
 1. After seeing Matt Carter's "Blogging and Photo Gallery" presentation, I began using Norman Walsh's XSL library (specifically flickr1.xsl) to leverage Flickr's API in Cascade Server.
-2. In June 2014, flickr1.xsl stopped working because an externally hosted namespace went offline:
-[http://nwalsh.com/xslt/ext/com.nwalsh.xslt.Digest](http://nwalsh.com/xslt/ext/com.nwalsh.xslt.Digest).
+2. In June 2014, flickr1.xsl stopped working because this [namespace](http://nwalsh.com/xslt/ext/com.nwalsh.xslt.Digest) went offline.
 3. To get around this, I've compiled a new version of the library that excludes all code related to that namespace.
 
 #### Related Links ####
