@@ -10,3 +10,7 @@ Velocity Format
 
 CSS
 p.uppercase {text-transform:uppercase;} // Converts Aug to AUG
+
+$_DateTool.whenIs($eventDate).minutes           -> -730
+Returns a ComparisonDateTool.Comparison between the result of DateTool.getCalendar() and the specified date.
+http://velocity.apache.org/tools/devel/javadoc/org/apache/velocity/tools/generic/ComparisonDateTool.html
