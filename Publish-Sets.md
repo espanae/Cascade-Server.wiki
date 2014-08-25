@@ -13,7 +13,7 @@ Published daily at 5:15 pm (no cron expression required):
 
 * [Admissions Open-Houses](http://www.union.edu/admissions/visit/open-houses/)
 
-Published daily at 12:05 am (no cron expression required):
+Published daily at 12:05 am:
 * [Admissions homepage](http://www.union.edu/admissions/)
 * [Admissions in Your Area](http://www.union.edu/admissions/in-your-area/)
 
