@@ -1,3 +1,7 @@
+## Goals
+* To get people to know what it feels like to be here.
+## Web Enhancement Goals
+* Consistent look and messaging with email
 Fields
 * Date-time (Time optional. 12:00 AM = no time).
 * Title (30 characters)
