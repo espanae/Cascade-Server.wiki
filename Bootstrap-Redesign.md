@@ -1,3 +1,5 @@
+## Layout
+
 | Column | Template | Thin-Wide-Thin | Thin-Wide | Wide | 
 | --- |:-----| :-------------------------| :-----| :-----|
 | First | | &lt;div class="col-md-3 col-sm-12"&gt; |
