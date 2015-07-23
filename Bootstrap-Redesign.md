@@ -1,7 +1,7 @@
 ## Layout
 
 | Column | Template | Thin-Wide-Thin | Thin-Wide | Wide | 
-| ------ |:---------| :--------------| :---------| :----|
-| First | | &lt;div class="col-md-3 col-sm-12"&gt; |
-| Second |  &lt;div id="second"&gt; | col-md-6 col-sm-12 | col-md-9 col-sm-12 | col-md-12 col-sm-12 | 
-| Third | &lt;aside id="third"&gt; | page-sidebar col-md-3 col-xs-12 | page-sidebar col-xs-12 visible-xs visible-sm | |
+|:------:|:--------:|:--------------:|:---------:|:----:|
+| First | | col-md-3 col-sm-12 | col-md-3 col-sm-12 |
+| Second |  id="second" | col-md-6 col-sm-12 | col-md-9 col-sm-12 | col-md-12 col-sm-12 | 
+| Third | id="third" | page-sidebar col-md-3 col-xs-12 | page-sidebar col-xs-12 visible-xs visible-sm | |
